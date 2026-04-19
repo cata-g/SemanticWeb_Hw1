@@ -1,0 +1,15 @@
+<!ELEMENT recipeApplication (recipes, users)>
+<!ELEMENT recipes (recipe+)>
+<!ELEMENT recipe (title, cuisines, difficulty)>
+<!ATTLIST recipe id ID #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT cuisines (cuisine, cuisine)>
+<!ELEMENT cuisine (#PCDATA)>
+<!ELEMENT difficulty (#PCDATA)>
+<!ELEMENT users (user+)>
+<!ELEMENT user (name, surname, cookingSkill, preferredCuisine)>
+<!ATTLIST user id ID #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT surname (#PCDATA)>
+<!ELEMENT cookingSkill (#PCDATA)>
+<!ELEMENT preferredCuisine (#PCDATA)>

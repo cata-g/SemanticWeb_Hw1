@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet type="text/xsl" href="../src/main/resources/xsl/recipes.xsl"?><recipeApplication xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../src/main/resources/schema/recipes.xsd">
+      
+  
+  <recipes>
+            
+    
+    <recipe id="r1">
+                  
+      
+      <title>Butternut Squash Risotto</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Italian</cuisine>
+                        
+        
+        <cuisine>Vegetarian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r2">
+                  
+      
+      <title>Chicken Noodle Stir Fry</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Asian</cuisine>
+                        
+        
+        <cuisine>Chinese</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r3">
+                  
+      
+      <title>Tomato Pasta Bake</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Italian</cuisine>
+                        
+        
+        <cuisine>Mediterranean</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r4">
+                  
+      
+      <title>Bean Chilli Bowls</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Mexican</cuisine>
+                        
+        
+        <cuisine>Vegetarian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r5">
+                  
+      
+      <title>Thai Pumpkin Curry</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Thai</cuisine>
+                        
+        
+        <cuisine>Asian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r6">
+                  
+      
+      <title>French Onion Soup</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>French</cuisine>
+                        
+        
+        <cuisine>European</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r7">
+                  
+      
+      <title>Moroccan Chickpea Stew</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Moroccan</cuisine>
+                        
+        
+        <cuisine>African</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r8">
+                  
+      
+      <title>Greek Lemon Potatoes</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Greek</cuisine>
+                        
+        
+        <cuisine>Mediterranean</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r9">
+                  
+      
+      <title>Beef Bourguignon</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>French</cuisine>
+                        
+        
+        <cuisine>European</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Advanced</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r10">
+                  
+      
+      <title>Spinach and Feta Pie</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Greek</cuisine>
+                        
+        
+        <cuisine>Vegetarian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r11">
+                  
+      
+      <title>Japanese Miso Ramen</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Japanese</cuisine>
+                        
+        
+        <cuisine>Asian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Advanced</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r12">
+                  
+      
+      <title>Spanish Tortilla</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Spanish</cuisine>
+                        
+        
+        <cuisine>European</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r13">
+                  
+      
+      <title>Indian Lentil Dahl</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Indian</cuisine>
+                        
+        
+        <cuisine>Vegetarian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r14">
+                  
+      
+      <title>Korean Rice Bowl</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Korean</cuisine>
+                        
+        
+        <cuisine>Asian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r15">
+                  
+      
+      <title>Romanian Cabbage Rolls</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Romanian</cuisine>
+                        
+        
+        <cuisine>European</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Advanced</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r16">
+                  
+      
+      <title>Turkish Red Lentil Soup</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Turkish</cuisine>
+                        
+        
+        <cuisine>Middle Eastern</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r17">
+                  
+      
+      <title>Lebanese Chicken Wraps</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Lebanese</cuisine>
+                        
+        
+        <cuisine>Middle Eastern</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r18">
+                  
+      
+      <title>American Sweet Potato Burgers</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>American</cuisine>
+                        
+        
+        <cuisine>Vegetarian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Beginner</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r19">
+                  
+      
+      <title>Vietnamese Pho</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Vietnamese</cuisine>
+                        
+        
+        <cuisine>Asian</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Advanced</difficulty>
+                
+    
+    </recipe>
+            
+    
+    <recipe id="r20">
+                  
+      
+      <title>Brazilian Black Bean Rice</title>
+                  
+      
+      <cuisines>
+                        
+        
+        <cuisine>Brazilian</cuisine>
+                        
+        
+        <cuisine>Latin American</cuisine>
+                      
+      
+      </cuisines>
+                  
+      
+      <difficulty>Intermediate</difficulty>
+                
+    
+    </recipe>
+          
+  
+    <recipe id="r21">
+      <title>test</title>
+      <cuisines>
+        <cuisine>Middle Eastern</cuisine>
+        <cuisine>European</cuisine>
+      </cuisines>
+      <difficulty>Intermediate</difficulty>
+    </recipe>
+  </recipes>
+      
+  
+  <users>
+            
+    
+    <user id="u1">
+                  
+      
+      <name>Ana</name>
+                  
+      
+      <surname>Ionescu</surname>
+                  
+      
+      <cookingSkill>Beginner</cookingSkill>
+                  
+      
+      <preferredCuisine>Asian</preferredCuisine>
+                
+    
+    </user>
+          
+    
+    <user id="u2">
+            
+      <name>Cata</name>
+            
+      <surname>Adv</surname>
+            
+      <cookingSkill>Advanced</cookingSkill>
+            
+      <preferredCuisine>Turkish</preferredCuisine>
+          
+    </user>
+      
+  </users>
+    
+
+</recipeApplication>
