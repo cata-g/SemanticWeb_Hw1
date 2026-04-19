@@ -4,7 +4,7 @@ A Java Spring Boot web application for recommending recipes using XML, XSD, DTD,
 
 ## Team Members
 
-- cata-g - solo project
+- cata-g - Catalin Barabas 1241EA
 
 ## Contributions
 
@@ -12,34 +12,4 @@ A Java Spring Boot web application for recommending recipes using XML, XSD, DTD,
 
 ## Public GitHub Repository
 
-Repository link: TODO - add the public GitHub repository URL after creating it.
-
-## How to Run
-
-Requirements:
-
-- Java 17 or newer
-- Maven
-
-Run from the project folder:
-
-```bash
-mvn spring-boot:run
-```
-
-Open:
-
-```text
-http://localhost:8080/
-```
-
-## Features
-
-- Loads recipes and users from a local XML file.
-- Displays recipes using XSL.
-- Adds recipes and users through forms.
-- Saves new data back to the XML file.
-- Recommends recipes by selected user's cooking skill.
-- Recommends recipes by selected user's cooking skill and preferred cuisine.
-- Filters the main recipe table by cuisine.
-- Shows recipe details using XPath.
+Repository link: https://github.com/cata-g/SemanticWeb_Hw1
