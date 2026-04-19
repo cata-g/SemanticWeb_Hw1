@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<main class="container py-4">
+  <header class="mb-4">
+    <h1 class="h4 mb-0">Recipe recommender</h1>
+  </header>
+
+  <div class="alert alert-light border py-2" th:if="${message}">
+    <span th:text="${message}"></span>
+  </div>
+
+  <section class="card mb-4" id="all-recipes">
+    <div class="card-body">
+      <div class="d-flex flex-wrap justify-content-between gap-3 mb-3">
+        <div>
+          <h2 class="h5 mb-1">All recipes</h2>
+          <p class="text-muted mb-0">Rows are highlighted using the selected user's skill level.</p>
+        </div>
+        <form method="get" th:action="@{/}" class="row gx-2 gy-2 align-items-end">
+          <div class="col-auto">
+            <label for="userId" class="form-label">User</label>
+            <select id="userId" name="userId" class="form-select form-select-sm">
+              <option th:each="user : ${users}"
+                      th:value="${user.id}"
+                      th:selected="${user.id == selectedUserId}"
+                      th:text="${user.name + ' ' + user.surname + ' - ' + user.cookingSkill}">
+              </option>
+            </select>
+          </div>
+          <div class="col-auto">
+            <label for="cuisine" class="form-label">Cuisine</label>
+            <select id="cuisine" name="cuisine" class="form-select form-select-sm">
+              <option value="">All cuisines</option>
+              <option th:each="cuisine : ${cuisines}"
+                      th:value="${cuisine}"
+                      th:selected="${cuisine == selectedCuisine}"
+                      th:text="${cuisine}"></option>
+            </select>
+          </div>
+          <div class="col-auto">
+            <button type="submit" class="btn btn-dark btn-sm">Apply</button>
+          </div>
+          <div class="col-auto">
+            <button type="submit"
+                    class="btn btn-outline-dark btn-sm"
+                    th:formaction="@{/recommendations/skill}">
+              By skill
+            </button>
+          </div>
+          <div class="col-auto">
+            <button type="submit"
+                    class="btn btn-outline-dark btn-sm"
+                    th:formaction="@{/recommendations/skill-and-cuisine}">
+              By skill and cuisine
+            </button>
+          </div>
+        </form>
+      </div>
+      <div class="table-responsive table-box" th:utext="${recipeTable}"></div>
+    </div>
+  </section>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <section class="card h-100" id="add-recipe">
+        <div class="card-body">
+          <h2 class="h5 mb-3">Add recipe</h2>
+          <form method="post" th:action="@{/recipes}" th:object="${recipe}" class="row g-3">
+            <div class="col-12">
+              <label for="title" class="form-label">Title</label>
+              <input id="title" type="text" class="form-control" th:field="*{title}" maxlength="100">
+              <div class="form-error" th:errors="*{title}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="cuisineOne" class="form-label">Cuisine 1</label>
+              <select id="cuisineOne" class="form-select" th:field="*{cuisineOne}">
+                <option value="">Choose</option>
+                <option th:each="cuisine : ${cuisines}" th:value="${cuisine}" th:text="${cuisine}"></option>
+              </select>
+              <div class="form-error" th:errors="*{cuisineOne}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="cuisineTwo" class="form-label">Cuisine 2</label>
+              <select id="cuisineTwo" class="form-select" th:field="*{cuisineTwo}">
+                <option value="">Choose</option>
+                <option th:each="cuisine : ${cuisines}" th:value="${cuisine}" th:text="${cuisine}"></option>
+              </select>
+              <div class="form-error" th:errors="*{cuisineTwo}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="difficulty" class="form-label">Difficulty</label>
+              <select id="difficulty" class="form-select" th:field="*{difficulty}">
+                <option value="">Choose</option>
+                <option th:each="difficulty : ${difficulties}" th:value="${difficulty}" th:text="${difficulty}"></option>
+              </select>
+              <div class="form-error" th:errors="*{difficulty}"></div>
+            </div>
+
+            <div class="col-12 text-end">
+              <button type="submit" class="btn btn-dark">Save recipe</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <div class="col-lg-5">
+      <section class="card h-100" id="add-user">
+        <div class="card-body">
+          <h2 class="h5 mb-3">Add user</h2>
+          <form method="post" th:action="@{/users}" th:object="${appUser}" class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Name</label>
+              <input id="name" type="text" class="form-control" th:field="*{name}" maxlength="50">
+              <div class="form-error" th:errors="*{name}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="surname" class="form-label">Surname</label>
+              <input id="surname" type="text" class="form-control" th:field="*{surname}" maxlength="50">
+              <div class="form-error" th:errors="*{surname}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="cookingSkill" class="form-label">Skill</label>
+              <select id="cookingSkill" class="form-select" th:field="*{cookingSkill}">
+                <option value="">Choose</option>
+                <option th:each="difficulty : ${difficulties}" th:value="${difficulty}" th:text="${difficulty}"></option>
+              </select>
+              <div class="form-error" th:errors="*{cookingSkill}"></div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="preferredCuisine" class="form-label">Cuisine</label>
+              <select id="preferredCuisine" class="form-select" th:field="*{preferredCuisine}">
+                <option value="">Choose</option>
+                <option th:each="cuisine : ${cuisines}" th:value="${cuisine}" th:text="${cuisine}"></option>
+              </select>
+              <div class="form-error" th:errors="*{preferredCuisine}"></div>
+            </div>
+
+            <div class="col-12 text-end">
+              <button type="submit" class="btn btn-dark">Save user</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+</body>
+</html>

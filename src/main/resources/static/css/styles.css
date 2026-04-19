@@ -1,0 +1,122 @@
+﻿body {
+  font-size: 14px;
+  background: #fff;
+}
+
+.container {
+  max-width: 1080px;
+}
+
+.nav-tabs .nav-link {
+  color: #6c757d;
+}
+
+.nav-tabs .nav-link.active {
+  color: #000;
+  border-bottom: 2px solid #000;
+  font-weight: 500;
+}
+
+.card,
+.form-control,
+.form-select,
+.btn,
+.alert,
+.list-group-item {
+  border-radius: 0.5rem;
+}
+
+.card,
+.alert,
+.list-group-item,
+.table-box {
+  border-color: #e0e0e0;
+}
+
+.form-label {
+  margin-bottom: 0.25rem;
+  color: #6c757d;
+  font-size: 0.8rem;
+}
+
+.form-error {
+  min-height: 1rem;
+  margin-top: 0.25rem;
+  color: #b00020;
+  font-size: 0.8rem;
+}
+
+.user-strip {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5rem;
+  background: #f8f9fa;
+}
+
+.user-strip span:not(:last-child)::after {
+  content: "|";
+  padding: 0 0.65rem;
+  color: #adb5bd;
+}
+
+.table-box {
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.75rem;
+}
+
+.recipe-table thead th {
+  background: #fafafa;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.recipe-table .match-row td {
+  background: #fffde7;
+}
+
+.recipe-table .other-row td {
+  background: #f1f8e9;
+}
+
+.difficulty-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.difficulty-Beginner {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.difficulty-Intermediate {
+  background: #fff3cd;
+  color: #664d03;
+}
+
+.difficulty-Advanced {
+  background: #f8d7da;
+  color: #842029;
+}
+
+.recipe-title {
+  font-weight: 500;
+}
+
+.recipe-subtitle {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 576px) {
+  .list-group-item {
+    align-items: flex-start !important;
+    flex-direction: column;
+  }
+}
